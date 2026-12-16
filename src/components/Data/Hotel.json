@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "name": "Luxer See View Hotel",
+        "location": "Maldives", 
+        "review": 112,
+        "rating": 4.8,
+        "price": 350,
+        "image":"/images/hotel1.jpg",
+        "featured":"true",
+        "description": "Experience the ultimate in luxury and relaxation at Luxer See View Hotel. Nestled in the heart of the Maldives, our hotel offers breathtaking views of the crystal-clear waters and pristine beaches. With world-class amenities, personalized service, and a range of activities to choose from, Luxer See View Hotel is the perfect destination for your next getaway.",
+        "facilities": [
+            {"name":"Free Wi-Fi"}, 
+            {"name":"Private Beach Access"},
+            {"name":"Infinity Pool"},
+            {"name":"Spa and Wellness Center"},
+            {"name":"Gourmet Dining"},
+            {"name":"Water Sports Activities"},
+            {"name":"Airport Shuttle Service"}
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Mountain Escape Resort",
+        "location": "Switzerland", 
+        "review": 89,
+        "rating": 4.5,
+        "price": 250,
+        "image":"/images/hotel2.jpg",
+        "featured":"false",
+        "description": "Escape to the mountains and experience the serenity of nature at Mountain Escape Resort. Located in the heart of Switzerland, our resort offers breathtaking views of the surrounding landscape and a peaceful retreat from the hustle and bustle of city life. With comfortable accommodations, excellent service, and a range of activities to choose from, Mountain Escape Resort is the perfect destination for your next getaway.",
+        "facilities": [
+            {"name": "Free Wi-Fi"}, 
+            {"name": "Mountain View Location"},
+            {"name": "Outdoor Pool"},
+            {"name": "Spa Services"},
+            {"name": "On-site Restaurant"},
+            {"name": "Yoga Classes"},
+            {"name": "Airport Shuttle Service"}
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Urban City Hotel",
+        "location": "New York , USA", 
+        "review": 150,
+        "rating": 4.2,
+        "price": 200,
+        "image":"/images/hotel3.jpg",
+        "featured":"false",
+        "description": "Experience the vibrant energy of New York City at Urban City Hotel. Located in the heart of Manhattan, our hotel offers easy access to the city's top attractions, shopping, and dining. With modern amenities, comfortable accommodations, and a friendly staff, Urban City Hotel is the perfect choice for your next urban adventure.",
+        "facilities": [
+            {"name": "Free Wi-Fi"}, 
+            {"name": "Central Location"},
+            {"name": "Rooftop Bar"},
+            {"name": "Fitness Center"},
+            {"name": "On-site Restaurant"},
+            {"name": "24-hour Concierge Service"},
+            {"name": "Airport Shuttle Service"}
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Romantic Beachfront Inn",
+        "location": "Bali, Indonesia", 
+        "review": 200,
+        "rating": 4.9,
+        "price": 300,
+        "image":"/images/hotel4.jpg",
+        "featured":"true",
+        "description": "Discover the ultimate beachside paradise at Romantic Beachfront Inn. Located in the beautiful island of Bali, our inn offers stunning views of the ocean and a tranquil escape from everyday life. With luxurious accommodations, exceptional service, and a range of activities to choose from, Romantic Beachfront Inn is the perfect destination for your next tropical getaway.",
+        "facilities": [
+            {"name": "Free Wi-Fi"}, 
+            {"name": "Private Beach Access"},
+            {"name": "Infinity Pool"},
+            {"name": "Spa and Wellness Center"},
+            {"name": "Gourmet Dining"},
+            {"name": "Water Sports Activities"},
+            {"name": "Airport Shuttle Service"}
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Desert Mirage Hotel",
+        "location": "Dubai, UAE", 
+        "review": 75,
+        "rating": 4.6,
+        "price": 400,
+        "image":"/images/hotel5.jpg",
+        "featured":"false",
+        "description": "Immerse yourself in the luxury of the desert at Desert Mirage Hotel. Located in the vibrant city of Dubai, our hotel offers a unique blend of modern amenities and traditional Arabian hospitality. With elegant accommodations, exceptional service, and a range of activities to choose from, Desert Mirage Hotel is the perfect destination for your next desert adventure.",
+        "facilities": [
+            {"name": "Free Wi-Fi"}, 
+            {"name": "Desert View Location"},
+            {"name": "Rooftop Bar"},
+            {"name": "Fitness Center"},
+            {"name": "Guided Tours"},
+            {"name": "Event Spaces"},
+            {"name": "Airport Shuttle Service"}
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Tropical Garden Resort",
+        "location": "Phuket, Thailand", 
+        "review": 180,
+        "rating": 4.7,
+        "price": 320,
+        "image":"/images/hotel6.jpg",
+        "featured":"true",
+        "description": "Experience the ultimate tropical getaway at Tropical Garden Resort. Located in the beautiful islands of Phuket, our resort offers stunning views of the ocean and a tranquil escape from everyday life. With luxurious accommodations, exceptional service, and a range of activities to choose from, Tropical Garden Resort is the perfect destination for your next island adventure.",
+        "facilities": [
+            {"name": "Free Wi-Fi"}, 
+            {"name": "Private Beach Access"},
+            {"name": "Infinity Pool"},
+            {"name": "Spa and Wellness Center"},
+            {"name": "Gourmet Dining"},
+            {"name": "Water Sports Activities"},
+            {"name": "Airport Shuttle Service"}
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Lakeview Boutique Hotel",
+        "location": "Queenstown, New Zealand", 
+        "review": 95,
+        "rating": 4.4,
+        "price": 280,
+        "image":"/images/hotel7.jpg",
+        "featured":"false",
+        "description": "Enjoy breathtaking lake views from our boutique hotel in Queenstown. Located in the heart of the city, our hotel offers a unique blend of modern comfort and traditional Scottish hospitality. With elegant accommodations, exceptional service, and a range of activities to choose from, Lakeview Boutique Hotel is the perfect destination for your next cultural adventure.",
+        "facilities": [
+            {"name": "Free Wi-Fi"}, 
+            {"name": "Lake View Location"},
+            {"name": "Rooftop Bar"},
+            {"name": "Fitness Center"},
+            {"name": "Guided Tours"},
+            {"name": "Event Spaces"},
+            {"name": "Airport Shuttle Service"}
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Forest Hideaway Cabin",
+        "location": "Tokyo, Japan", 
+        "review": 120,
+        "rating": 4.3,
+        "price": 220,
+        "image":"/images/hotel8.jpg",
+        "featured":"true",
+        "description": "Immerse yourself in the tranquility of the forest at Forest Hideaway Cabin. Located in the heart of Tokyo, our cabin offers a unique blend of modern comfort and traditional Japanese hospitality. With elegant accommodations, exceptional service, and a range of activities to choose from, Forest Hideaway Cabin is the perfect destination for your next nature retreat.",
+        "facilities": [
+            {"name": "Free Wi-Fi"}, 
+            {"name": "Forest Location"},
+            {"name": "Rooftop Bar"},
+            {"name": "Fitness Center"},
+            {"name": "On-site Restaurant"},
+            {"name": "24-hour Concierge Service"},
+            {"name": "Airport Shuttle Service"}
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Historic Palace Hotel",
+        "location": "Vienna, Australia", 
+        "review": 130,
+        "rating": 4.5,
+        "price": 270,
+        "image":"/images/hotel9.jpg",
+        "featured":"false",
+        "description": "Experience the ultimate historic elegance at Historic Palace Hotel. Located in the charming city of Vienna, our hotel offers a glimpse into the past with its stunning architecture and timeless ambiance. With luxurious accommodations, exceptional service, and a range of activities to choose from, Historic Palace Hotel is the perfect destination for your next cultural adventure.",
+        "facilities": [
+            {"name": "Free Wi-Fi"}, 
+            {"name": "Historic Location"},
+            {"name": "Rooftop Bar"},
+            {"name": "Fitness Center"},
+            {"name": "On-site Restaurant"},
+            {"name": "24-hour Concierge Service"},
+            {"name": "Airport Shuttle Service"}
+        ]
+    },
+    {
+        "id": 43,
+        "name": "Pyramids of Giza Hotel",
+        "location": "Vienna, Australia", 
+        "review": 140,
+        "rating": 3.5,
+        "price": 280,
+        "image":"/images/pyramids-of-giza.jpg",
+        "featured":"false",
+        "description": "Experience the ultimate historic elegance at Pyramids of Giza Hotel. Located in the charming city of Vienna, our hotel offers a glimpse into the past with its stunning architecture and timeless ambiance. With luxurious accommodations, exceptional service, and a range of activities to choose from, Historic Palace Hotel is the perfect destination for your next cultural adventure.",
+        "facilities": [
+            {"name": "Free Wi-Fi"}, 
+            {"name": "Historic Location"},
+            {"name": "Rooftop Bar"},
+            {"name": "Fitness Center"},
+            {"name": "On-site Restaurant"},
+            {"name": "24-hour Concierge Service"},
+            {"name": "Airport Shuttle Service"}
+        ]
+    }
+]

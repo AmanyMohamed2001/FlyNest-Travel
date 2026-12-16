@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Kreon:wght@300..700&display=swap');
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden ;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: "Kreon", serif;
+  width: 100%;
+}
+:root{
+  --primary-color: #017b6e; 
+  --secondary-color: #f26f55;
+  --section-bg: #12151e;
+  --section-light: #222839;
+  --background-linear: linear-gradient(180deg, #efeedb 0%, rgba(239, 238, 219, 0)100%);
+  --primary-pera: #8f94a3;
+  --white-color:#f4f5f6;
+  --border-color: rgba(248, 250, 252, 0.08);
+  --transition-regular: all 0.4s ease-in-out;
+  --kaushanScript-family: "Kreon", serif;
+}
+.row {
+  margin-right: 0 !important;
+  margin-left: 0 !important;
+}
+html{
+ scroll-behavior: smooth;
+ width: 100%;
+}
+.section,.footer,.header{
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+.container{
+  padding-right: 0 !important;
+}
+ul{
+  list-style: none;
+}
+a{
+    text-decoration: none !important;
+}
+input{
+  box-sizing: border-box;
+  border: 1px solid ;
+  text-align: left;
+  padding: 5px 15px;
+  font-size: 16px;
+}
+@media screen and (max-width: 1440px) {
+  .container{
+    width: 100%;
+    margin: 0 auto;
+  }
+.navbar-collapse1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+}
+@media  screen and (max-width:430px) {
+  .container{
+    width: 100%;
+    margin: 0 auto;
+  }
+  .navbar-collapse1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+form .btn,form .btn:hover,form .btn a,form .btn a:hover{
+    background-color: orangered;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+}
+}
+h1,h2,h3,h4,h5,h6,p{
+  margin-left: 5%;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+@media (max-width: 1012px) {
+  .navbar-toggler {
+    display: block !important;
+    position: relative;
+    z-index: 10001;
+  }
+  .navbar-nav {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px; 
+  }
+  .navbar-collapse {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #111111; 
+    z-index: 10000;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease-in-out;
+  }
+  .navbar-collapse.show {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .navbar-collapse .nav-link {
+    color: #ffffff !important;
+    text-align: center;
+    margin-top: 5%;
+  }
+ .hand-img{
+    flex-direction: none !important;
+ }
+}
+@media (max-width: 400px) {
+  .navbar-toggler {
+    display: block !important;
+    position: relative;
+    z-index: 10001;
+  }
+  .navbar-nav {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px; 
+  }
+  .navbar-collapse {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #111111; 
+    z-index: 10000;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease-in-out;
+  }
+  .navbar-collapse.show {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .navbar-collapse .nav-link {
+    color: #ffffff !important;
+    text-align: center;
+    margin-top: 5%;
+  }
+  .hand-img{
+    flex-direction: none !important;
+  }
+  .footer-middle .form-control{
+    margin-bottom: 16px;
+  }
+}

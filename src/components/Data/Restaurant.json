@@ -1,0 +1,110 @@
+[
+    {
+        "id": 10,
+        "title": "The Gourmet Kitchen",
+        "cuisine": "Italian , Thailand",
+        "location": "123 Main St, Anytown",
+        "rating": 4.5,
+        "priceRange": "95$",
+        "oldPrice": "120$",
+        "reviews": 20,
+        "tags": "New, Popular, Family-Friendly",
+        "image": "/images/restaurant2.png"
+    },
+    {
+        "id": 11,
+        "title": "Sushi World",
+        "cuisine": "Japanese, Tokyo",
+        "location": "456 Elm St, Othertown",
+        "rating": 4.7,
+        "priceRange": "80$",
+        "oldPrice": "100$",
+        "reviews": 35,
+        "tags": "Featured, Trendy, Authentic",
+        "image": "/images/restaurant3.png"
+    },
+    {
+        "id": 12,
+        "title": "Spice Route",
+        "cuisine": "Indian, Mumbai",
+        "location": "789 Oak St, Sometown",
+        "rating": 4.3,
+        "priceRange": "70$",
+        "oldPrice": "90$",
+        "reviews": 15,
+        "tags": "New, Popular, Family-Friendly",
+        "image": "/images/restaurant4.png"
+    },
+    {
+        "id": 13,
+        "title": "Seafood Delight",
+        "cuisine": "Sydney, Australia",
+        "location": "321 Maple St, Anothertown",
+        "rating": 4.6,
+        "priceRange": "85$",
+        "oldPrice": "110$",
+        "reviews": 25,
+        "tags": "Featured, Trendy, Authentic",
+        "image": "/images/restaurant5.png"
+    },
+    {
+        "id": 14,
+        "title": "Bistro & Cafe",
+        "cuisine": "Vegan, Berlin",
+        "location": "654 Pine St, Yetanothertown",
+        "rating": 4.8,
+        "priceRange": "75$",
+        "oldPrice": "95$",
+        "reviews": 30,
+        "tags": "Contemporary, Cozy, Healthy",
+        "image": "/images/restaurant6.png"
+    },
+    {
+        "id": 15,
+        "title": "The Steakhouse",
+        "cuisine": "Texas, New York",
+        "location": "987 Cedar St, Lasttown",
+        "rating": 4.4,
+        "priceRange": "90$",
+        "oldPrice": "115$",
+        "reviews": 18,
+        "tags": "Recommended, Classic, Meat Lovers",
+        "image": "/images/restaurant7.png"
+    },
+    {
+        "id": 16,
+        "title": "Cafe House", 
+        "cuisine": "Berlin, Germany",
+        "location": "159 Spruce St, Finaltown",
+        "rating": 4.9,
+        "priceRange": "65$",
+        "oldPrice": "85$",
+        "reviews": 40,
+        "tags": "Friendly, Cozy, Affordable",
+        "image": "/images/restaurant8.png"
+    },
+    {
+        "id": 17,
+        "title": "Grand Dine",
+        "cuisine": "Italian, Rome",
+        "location": "753 Birch St, Ultimatecity",
+        "rating": 4.5,
+        "priceRange": "85$",
+        "oldPrice": "105$",
+        "reviews": 22,
+        "tags": "Authentic, Family-Friendly, Delicious",
+        "image": "/images/restaurant9.png"
+    },
+    {
+        "id": 18,
+        "title": "Urban Grill",
+        "cuisine": "Vegan, Los Angeles",
+        "location": "852 Willow St, Veggieville",
+        "rating": 4.7,
+        "priceRange": "70$",
+        "oldPrice": "90$",
+        "reviews": 28,
+        "tags": "Healthy, Trendy, Plant-Based",
+        "image": "/images/restaurant1.png"
+    }
+]
