@@ -1,4 +1,4 @@
-import './home.css';
+import './Home.css';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { FaMap, FaQuestion, FaHome } from "react-icons/fa";
